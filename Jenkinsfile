@@ -18,20 +18,20 @@ pipeline {
 
         stage('3. Build & Tag Docker Image') {
             steps {
-                bat '"C:\\Users\\STUDENT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t localhost:5000/python-app:1 .'
+                bat '"C:\\Users\\STUDENT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t localhost:5000/anna:1 .'
             }
         }
 
         stage('4. Push Image to Registry') {
             steps {
-                bat '"C:\\Users\\STUDENT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" push localhost:5000/python-app:1'
+                bat '"C:\\Users\\STUDENT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" push localhost:5000/anna:1'
             }
         }
     }
 
     post {
         success {
-            echo "Pushed localhost:5000/python-app:1"
+            echo "Pushed localhost:5000/anna:1"
         }
     }
 }
